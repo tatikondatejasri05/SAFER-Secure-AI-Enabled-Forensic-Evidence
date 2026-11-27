@@ -1,0 +1,112 @@
+##############################################################
+# SAFER - Secure AI-Enabled Forensic Evidence Repository
+# Docker Compose Configuration
+##############################################################
+
+version: "3.9"
+
+services:
+  # ──────────────────────────────────────────────────────────
+  # PostgreSQL Database
+  # ──────────────────────────────────────────────────────────
+  db:
+    image: postgres:15-alpine
+    container_name: safer-db
+    restart: unless-stopped
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-safer}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-safer_password}
+      POSTGRES_DB: ${POSTGRES_DB:-safer_db}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    networks:
+      - safer-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-safer} -d ${POSTGRES_DB:-safer_db}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ──────────────────────────────────────────────────────────
+  # MinIO Object Storage
+  # ──────────────────────────────────────────────────────────
+  minio:
+    image: minio/minio:latest
+    container_name: safer-minio
+    restart: unless-stopped
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ACCESS_KEY:-minioadmin}
+      MINIO_ROOT_PASSWORD: ${MINIO_SECRET_KEY:-minioadmin123}
+    volumes:
+      - miniodata:/data
+    command: server /data --console-address ":9001"
+    networks:
+      - safer-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/live"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # ──────────────────────────────────────────────────────────
+  # FastAPI Backend
+  # ──────────────────────────────────────────────────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: safer-backend
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
+    volumes:
+      - ./backend:/app
+      - ./data:/app/data
+    env_file:
+      - .env
+    networks:
+      - safer-network
+
+  # ──────────────────────────────────────────────────────────
+  # React Frontend
+  # ──────────────────────────────────────────────────────────
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: safer-frontend
+    restart: unless-stopped
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    env_file:
+      - .env
+    networks:
+      - safer-network
+
+# ──────────────────────────────────────────────────────────
+# Named Volumes
+# ──────────────────────────────────────────────────────────
+volumes:
+  pgdata:
+    driver: local
+  miniodata:
+    driver: local
+
+# ──────────────────────────────────────────────────────────
+# Networks
+# ──────────────────────────────────────────────────────────
+networks:
+  safer-network:
+    driver: bridge
