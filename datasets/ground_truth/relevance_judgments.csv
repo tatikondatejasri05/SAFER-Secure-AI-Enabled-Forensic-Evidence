@@ -1,0 +1,101 @@
+query_id,query_text,evidence_id,relevance_score
+Q01,suspicious financial wire transfers and unauthorized banking activity,EVD0001,2
+Q01,suspicious financial wire transfers and unauthorized banking activity,EVD0002,2
+Q01,suspicious financial wire transfers and unauthorized banking activity,EVD0003,2
+Q01,suspicious financial wire transfers and unauthorized banking activity,EVD0004,3
+Q01,suspicious financial wire transfers and unauthorized banking activity,EVD0005,3
+Q01,suspicious financial wire transfers and unauthorized banking activity,EVD0006,3
+Q01,suspicious financial wire transfers and unauthorized banking activity,EVD0007,2
+Q01,suspicious financial wire transfers and unauthorized banking activity,EVD0008,2
+Q01,suspicious financial wire transfers and unauthorized banking activity,EVD0009,2
+Q01,suspicious financial wire transfers and unauthorized banking activity,EVD0010,3
+Q02,forged commercial invoices and shell vendor payments,EVD0001,2
+Q02,forged commercial invoices and shell vendor payments,EVD0002,2
+Q02,forged commercial invoices and shell vendor payments,EVD0003,3
+Q02,forged commercial invoices and shell vendor payments,EVD0004,2
+Q02,forged commercial invoices and shell vendor payments,EVD0005,2
+Q02,forged commercial invoices and shell vendor payments,EVD0006,3
+Q02,forged commercial invoices and shell vendor payments,EVD0007,3
+Q02,forged commercial invoices and shell vendor payments,EVD0008,2
+Q02,forged commercial invoices and shell vendor payments,EVD0009,3
+Q02,forged commercial invoices and shell vendor payments,EVD0010,3
+Q03,phishing emails with spoofed domains and credential harvesting,EVD0201,3
+Q03,phishing emails with spoofed domains and credential harvesting,EVD0202,3
+Q03,phishing emails with spoofed domains and credential harvesting,EVD0203,2
+Q03,phishing emails with spoofed domains and credential harvesting,EVD0204,2
+Q03,phishing emails with spoofed domains and credential harvesting,EVD0205,3
+Q03,phishing emails with spoofed domains and credential harvesting,EVD0206,2
+Q03,phishing emails with spoofed domains and credential harvesting,EVD0207,2
+Q03,phishing emails with spoofed domains and credential harvesting,EVD0208,3
+Q03,phishing emails with spoofed domains and credential harvesting,EVD0209,2
+Q03,phishing emails with spoofed domains and credential harvesting,EVD0210,3
+Q04,spear phishing attachments targeting finance officers,EVD0201,3
+Q04,spear phishing attachments targeting finance officers,EVD0202,3
+Q04,spear phishing attachments targeting finance officers,EVD0203,3
+Q04,spear phishing attachments targeting finance officers,EVD0204,2
+Q04,spear phishing attachments targeting finance officers,EVD0205,2
+Q04,spear phishing attachments targeting finance officers,EVD0206,2
+Q04,spear phishing attachments targeting finance officers,EVD0207,3
+Q04,spear phishing attachments targeting finance officers,EVD0208,3
+Q04,spear phishing attachments targeting finance officers,EVD0209,3
+Q04,spear phishing attachments targeting finance officers,EVD0210,2
+Q05,stolen personal identity documents and forged KYC records,EVD0351,3
+Q05,stolen personal identity documents and forged KYC records,EVD0352,3
+Q05,stolen personal identity documents and forged KYC records,EVD0353,3
+Q05,stolen personal identity documents and forged KYC records,EVD0354,3
+Q05,stolen personal identity documents and forged KYC records,EVD0355,2
+Q05,stolen personal identity documents and forged KYC records,EVD0356,2
+Q05,stolen personal identity documents and forged KYC records,EVD0357,3
+Q05,stolen personal identity documents and forged KYC records,EVD0358,2
+Q05,stolen personal identity documents and forged KYC records,EVD0359,3
+Q05,stolen personal identity documents and forged KYC records,EVD0360,3
+Q06,compromised SSN and exposed employee PII spreadsheets,EVD0351,3
+Q06,compromised SSN and exposed employee PII spreadsheets,EVD0352,2
+Q06,compromised SSN and exposed employee PII spreadsheets,EVD0353,3
+Q06,compromised SSN and exposed employee PII spreadsheets,EVD0354,3
+Q06,compromised SSN and exposed employee PII spreadsheets,EVD0355,2
+Q06,compromised SSN and exposed employee PII spreadsheets,EVD0356,2
+Q06,compromised SSN and exposed employee PII spreadsheets,EVD0357,3
+Q06,compromised SSN and exposed employee PII spreadsheets,EVD0358,2
+Q06,compromised SSN and exposed employee PII spreadsheets,EVD0359,3
+Q06,compromised SSN and exposed employee PII spreadsheets,EVD0360,2
+Q07,unauthorized SSH brute force login attempts from external IP,EVD0501,3
+Q07,unauthorized SSH brute force login attempts from external IP,EVD0502,3
+Q07,unauthorized SSH brute force login attempts from external IP,EVD0503,3
+Q07,unauthorized SSH brute force login attempts from external IP,EVD0504,3
+Q07,unauthorized SSH brute force login attempts from external IP,EVD0505,2
+Q07,unauthorized SSH brute force login attempts from external IP,EVD0506,2
+Q07,unauthorized SSH brute force login attempts from external IP,EVD0507,2
+Q07,unauthorized SSH brute force login attempts from external IP,EVD0508,3
+Q07,unauthorized SSH brute force login attempts from external IP,EVD0509,3
+Q07,unauthorized SSH brute force login attempts from external IP,EVD0510,2
+Q08,privilege escalation and after-hours data exfiltration,EVD0501,3
+Q08,privilege escalation and after-hours data exfiltration,EVD0502,2
+Q08,privilege escalation and after-hours data exfiltration,EVD0503,3
+Q08,privilege escalation and after-hours data exfiltration,EVD0504,3
+Q08,privilege escalation and after-hours data exfiltration,EVD0505,3
+Q08,privilege escalation and after-hours data exfiltration,EVD0506,2
+Q08,privilege escalation and after-hours data exfiltration,EVD0507,2
+Q08,privilege escalation and after-hours data exfiltration,EVD0508,2
+Q08,privilege escalation and after-hours data exfiltration,EVD0509,3
+Q08,privilege escalation and after-hours data exfiltration,EVD0510,2
+Q09,quarterly board meeting minutes and operational procedures,EVD0651,3
+Q09,quarterly board meeting minutes and operational procedures,EVD0652,3
+Q09,quarterly board meeting minutes and operational procedures,EVD0653,2
+Q09,quarterly board meeting minutes and operational procedures,EVD0654,3
+Q09,quarterly board meeting minutes and operational procedures,EVD0655,2
+Q09,quarterly board meeting minutes and operational procedures,EVD0656,3
+Q09,quarterly board meeting minutes and operational procedures,EVD0657,3
+Q09,quarterly board meeting minutes and operational procedures,EVD0658,2
+Q09,quarterly board meeting minutes and operational procedures,EVD0659,2
+Q09,quarterly board meeting minutes and operational procedures,EVD0660,3
+Q10,IT infrastructure maintenance and vendor SLA agreements,EVD0651,3
+Q10,IT infrastructure maintenance and vendor SLA agreements,EVD0652,3
+Q10,IT infrastructure maintenance and vendor SLA agreements,EVD0653,2
+Q10,IT infrastructure maintenance and vendor SLA agreements,EVD0654,2
+Q10,IT infrastructure maintenance and vendor SLA agreements,EVD0655,2
+Q10,IT infrastructure maintenance and vendor SLA agreements,EVD0656,2
+Q10,IT infrastructure maintenance and vendor SLA agreements,EVD0657,2
+Q10,IT infrastructure maintenance and vendor SLA agreements,EVD0658,2
+Q10,IT infrastructure maintenance and vendor SLA agreements,EVD0659,2
+Q10,IT infrastructure maintenance and vendor SLA agreements,EVD0660,3
